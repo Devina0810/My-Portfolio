@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useMemo } from 'react';
 import { FaGithub, FaLinkedin, FaEnvelope } from 'react-icons/fa';
 import { LazyMotion, domAnimation, m, AnimatePresence } from 'framer-motion';
-import p3 from '../assets/p3.jpg';
+import p2 from '../assets/p2.jpeg';
 
 /* ------- data that never changes -------- */
 const roles = ['Full-Stack Developer', 'DSA Enthusiast', 'Student'];
