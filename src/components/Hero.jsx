@@ -140,7 +140,7 @@ function Hero() {
               className="relative w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-cyan-400 shadow-[0_0_40px_rgba(6,182,212,0.8)] group image-container"
             >
               <div className="absolute inset-0 rotating-border rounded-full" />
-              <img src={p3} alt="Devina Yadav" className="w-full h-full object-cover relative z-10" loading="lazy" />
+              <img src={p2} alt="Devina Yadav" className="w-full h-full object-cover relative z-10" loading="lazy" />
               <div className="absolute inset-0 image-overlay" />
             </m.div>
           </m.div>

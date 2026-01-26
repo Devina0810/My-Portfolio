@@ -115,7 +115,7 @@ function About() {
                     whileInView={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.6, delay: 1.6 }}
                     viewport={{ once: true }}
-                    href="/DevinaYadav_Resume.pdf"
+                    href="/DevinaYadav_Resume-1.pdf"
                     target="_blank"
                     rel="noopener noreferrer"
                     whileHover={{ scale: 1.05 }}
