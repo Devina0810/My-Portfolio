@@ -57,7 +57,7 @@ function Footer() {
           <m.div initial={{ opacity: 0, scale: 0.8 }} whileInView={{ opacity: 1, scale: 1 }} transition={{ duration: 0.6, delay: 0.2 }} viewport={{ once: true }} className="mb-8">
             <h3 className="text-3xl font-bold mb-2 footer-name-gradient">Devina Yadav</h3>
             <m.p initial={{ opacity: 0, y: 10 }} whileInView={{ opacity: 1, y: 0 }} transition={{ delay: 0.4 }} className="text-gray-200 font-medium footer-subtitle">
-              Frontend Developer &amp; DSA Enthusiast
+              Full-Stack Developer &amp; DSA Enthusiast
             </m.p>
           </m.div>
 

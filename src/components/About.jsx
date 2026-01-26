@@ -1,6 +1,6 @@
 import React from 'react';
 import { LazyMotion, domAnimation, m } from 'framer-motion';
-import p1 from '../assets/p1.jpg';
+import p1 from '../assets/p1.jpeg';
 
 /* --------------------------------------------- */
 function About() {
