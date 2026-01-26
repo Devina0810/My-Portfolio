@@ -53,6 +53,8 @@ const BackToTop = () => {
               className="absolute w-1 h-1 rounded-full"
               style={{
                 background: i % 3 === 0 ? '#06b6d4' : i % 3 === 1 ? '#a855f7' : '#ec4899',
+                left: '50%',
+                top: '50%'
               }}
               animate={{
                 x: [0, Math.cos(i * 60 * Math.PI / 180) * 30],
@@ -64,10 +66,6 @@ const BackToTop = () => {
                 duration: 2,
                 repeat: Infinity,
                 delay: i * 0.2
-              }}
-              style={{
-                left: "50%",
-                top: "50%"
               }}
             />
           ))}
