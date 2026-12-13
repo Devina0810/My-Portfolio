@@ -102,8 +102,11 @@ function About() {
                     viewport={{ once: true }}
                     className="text-gray-100 mb-6 leading-relaxed font-medium about-description"
                   >
-                    I am currently in my third year of studying Computer Science at the Indian Institute of
-                    Information Technology&nbsp;(IIIT) Kota …
+                    I am a fourth-year Computer Science student at the Indian Institute of Information
+                    Technology&nbsp;(IIIT) Kota and an SDE Intern at Amazon, where I build data and
+                    backend tooling on AWS. I enjoy full-stack development, data structures and
+                    algorithms, and turning ideas into polished, reliable products. Alongside my studies, I
+                    serve as a Student Placement Coordinator Trainee at the Training and Placement Cell.
                   </m.p>
 
                   {/* ----------- timeline ----------- */}
@@ -160,6 +163,8 @@ function Timeline() {
   const items = [
     { year: '2022', text: 'Completed 12th standard with PCM from Maharani Gayatri Devi Girls School' },
     { year: '2023', text: 'Started B.Tech in Computer Science at Indian Institute of Information Technology (IIIT) Kota' },
+    { year: '2025', text: 'Joined the Training and Placement Cell, IIIT Kota as Student Placement Coordinator Trainee' },
+    { year: '2026', text: 'SDE Intern at Amazon, Gurugram (July – December 2026)' },
     { year: '2027', text: 'Expected graduation with B.Tech in Computer Science from IIIT Kota' }
   ];
   return (

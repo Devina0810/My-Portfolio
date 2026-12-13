@@ -4,7 +4,7 @@ import { LazyMotion, domAnimation, m, AnimatePresence } from 'framer-motion';
 import p2 from '../assets/p2.jpeg';
 
 /* ------- data that never changes -------- */
-const roles = ['Full-Stack Developer', 'DSA Enthusiast', 'Student'];
+const roles = ['Full-Stack Developer', 'SDE Intern @ Amazon', 'DSA Enthusiast', 'CSE Student @ IIIT Kota'];
 
 const socials = [
   { icon: FaGithub,   href: 'https://github.com/Devina0810',                       color: 'text-gray-100 hover:text-purple-300' },

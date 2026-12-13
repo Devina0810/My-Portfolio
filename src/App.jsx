@@ -8,6 +8,7 @@ import Hero     from './components/Hero';
 import About    from './components/About';
 import Skills   from './components/Skills';
 import Projects from './components/Projects';
+import Experience from './components/Experience';
 import Contact  from './components/Contact';
 import Footer   from './components/Footer';
 import BackToTop from './components/BackToTop';
@@ -59,6 +60,7 @@ function App() {
               <Section delay={0.2}><Header darkMode={darkMode} toggleTheme={toggleTheme} /></Section>
               <Section delay={0.3}><Hero /></Section>
               <Section><About /></Section>
+              <Section><Experience /></Section>
               <Section><Skills /></Section>
               <Section><Projects /></Section>
               <Section><Contact /></Section>

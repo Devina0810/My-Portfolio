@@ -8,15 +8,15 @@ import { FaGithub, FaExternalLinkAlt, FaEye } from 'react-icons/fa';
 const projects = [
   {
     title: 'Linkora',
-    description: 'A real-time language exchange platform with video calls and authentication.',
+    description: 'Full-stack language exchange platform with instant chat and 1:1 video calls via Stream API, smart friend recommendations based on language interests, and a responsive multi-theme UI.',
     image: '/linkora.jpg',
-    tags: ['MERN', 'WebRTC', 'MongoDB', 'Socket.io'],
+    tags: ['React', 'Node.js', 'MongoDB', 'Stream API'],
     githubLink: 'https://github.com/Devina0810/Linkora',
     liveLink: 'https://linkora-xyyp.onrender.com/'
   },
   {
     title: 'Maison Belle',
-    description: 'Full e-commerce site with cart, auth and Razorpay payments.',
+    description: 'MERN e-commerce platform handling 300+ concurrent users at sub-600ms response; MongoDB indexing across 15+ REST APIs cut latency by 40%. Includes secure auth, admin dashboard and Razorpay payments.',
     image: 'https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?auto=format&fit=crop&w=1000&q=80',
     tags: ['React', 'Node.js', 'MongoDB', 'Zustand', 'JWT', 'Razorpay'],
     githubLink: 'https://github.com/Devina0810/Maison-Belle',
