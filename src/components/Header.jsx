@@ -36,7 +36,7 @@ const Header = ({ darkMode, toggleTheme }) => {
     setMobileMenuOpen(false);
   };
 
-  const navItems = ['home', 'about', 'skills', 'projects', 'contact'];
+  const navItems = ['home', 'about', 'experience', 'skills', 'projects', 'contact'];
 
   return (
     <motion.header

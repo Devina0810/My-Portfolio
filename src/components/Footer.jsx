@@ -37,7 +37,7 @@ function Footer() {
     { Icon: FaInstagram,url: 'https://www.instagram.com/devinayadav_8/',           extra: 'hover:bg-pink-600' }
   ];
 
-  const navLinks = ['home', 'about', 'skills', 'projects', 'contact'];
+  const navLinks = ['home', 'about', 'experience', 'skills', 'projects', 'contact'];
 
   return (
     <LazyMotion features={domAnimation}>

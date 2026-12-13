@@ -57,7 +57,6 @@ const skillCategories = [
       { name: 'Git',       icon: <FaGit className="text-orange-500" /> },
       { name: 'GitHub',    icon: <FaGithub className="text-gray-300" /> },
       { name: 'VS Code',   icon: <span className="text-blue-500 font-bold">VS</span> },
-      { name: 'Eclipse',   icon: <span className="text-purple-500 font-bold">EC</span> },
       { name: 'Postman',   icon: <SiPostman className="text-orange-600" /> },
       { name: 'Firebase',  icon: <SiFirebase className="text-yellow-400" /> },
       { name: 'Appwrite',  icon: <SiAppwrite className="text-pink-500" /> }
@@ -70,7 +69,7 @@ const skillCategories = [
     frontContent: 'My professional interests',
     color: 'from-green-500 to-cyan-500',
     skills: [
-      { name: 'DSA (100+ problems)',   icon: <span className="text-green-500 font-bold">DSA</span> },
+      { name: 'DSA (200+ problems)',   icon: <span className="text-green-500 font-bold">DSA</span> },
       { name: 'Web Development',       icon: <span className="text-blue-500 font-bold">Web</span> },
       { name: 'OOP',                   icon: <span className="text-purple-500 font-bold">OOP</span> },
       { name: 'UI / UX',               icon: <span className="text-pink-500 font-bold">UI</span> }
